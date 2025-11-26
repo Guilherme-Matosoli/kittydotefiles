@@ -1,0 +1,23 @@
+font_family FiraCode Nerd Font
+font_size 11
+
+
+cursor_trail 5
+cursor_trail_decay 0.1 0.4
+
+
+shell /usr/bin/zsh
+
+
+background_opacity 0.95
+# background #ffffff
+background_blur 32
+dynamic_background_opacity yes
+
+hide_window_decorations yes
+
+
+# BEGIN_KITTY_THEME
+# Everforest Light Hard
+include current-theme.conf
+# END_KITTY_THEME
